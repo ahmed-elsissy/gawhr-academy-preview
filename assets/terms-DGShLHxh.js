@@ -1,0 +1,1 @@
+import{M as e,t}from"./jsx-runtime-BZu5Q7sQ.js";import{t as n}from"./LegalPage-B0MjXeHN.js";import{t as r}from"./meta-DOeJsHPk.js";var i=t(),a=()=>r(`terms`,`/terms`),o={quiet:!0},s=e(function(){return(0,i.jsx)(n,{doc:`terms`})});export{s as default,o as handle,a as meta};
