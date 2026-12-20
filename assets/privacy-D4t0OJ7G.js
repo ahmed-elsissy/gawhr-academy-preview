@@ -1,0 +1,1 @@
+import{j as e,t}from"./jsx-runtime-3_5GIy4h.js";import{t as n}from"./LegalPage-Biavo5J0.js";import{t as r}from"./meta-9vSns75N.js";var i=t(),a=()=>r(`privacy`,`/privacy`),o={quiet:!0},s=e(function(){return(0,i.jsx)(n,{doc:`privacy`})});export{s as default,o as handle,a as meta};
