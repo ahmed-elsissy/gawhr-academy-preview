@@ -1,0 +1,1 @@
+import{d as e}from"./content-BrKaNUwH.js";import{t}from"./jsx-runtime-3_5GIy4h.js";var n=t();function r({status:t}){return(0,n.jsx)(`span`,{className:`chip status-chip status-${t}`,children:e.library.statusLabels[t]})}export{r as t};
